@@ -2,6 +2,8 @@
 
 3,000 particles riding a curl-noise flow field, drawn on a plain 2D canvas. The field is built from a small value-noise grid, and each particle follows the curl of that field — the direction perpendicular to the noise gradient — which is what makes everything swirl in loops instead of drifting off in one direction. The field slowly evolves over time, so the storm never quite repeats itself.
 
+Play: https://shimrana00-ux.github.io/procedural-particle-storm/
+
 ![Procedural Particle Storm demo](demo.svg)
 
 ## Playing with it
@@ -19,5 +21,7 @@
 - **Color swatches** — Violet, Ember, Lagoon, and Mono palettes
 
 ## Running it locally
+
+Open `index.html` in any browser. Single file, no dependencies.
 
 Built by Shimran Alam.
